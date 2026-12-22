@@ -14,7 +14,6 @@ android.ndk = 23c
 android.ndk_api = 24
 android.build_tools = 35.0.0
 android.accept_sdk_license = True
-android.skip_update = True
 
 android.archs = arm64-v8a, armeabi-v7a
 
